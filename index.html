@@ -2,471 +2,519 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alberto García · SRE, DevOps &amp; Observability</title>
+    <meta
+      name="description"
+      content="Portfolio de Alberto García, SRE, DevOps y especialista en observabilidad con base FullStack. Grafana, Elastic, OpenTelemetry, Kubernetes, gestión de cambios y desarrollo web."
+    />
+    <meta name="theme-color" content="#1e2326" />
+    <meta property="og:title" content="Alberto García · Observabilidad & FullStack" />
+    <meta property="og:description" content="Hago que los sistemas se vean por dentro: observabilidad, automatización y desarrollo web." />
+    <meta property="og:image" content="img/yo.JPG" />
+    <meta property="og:type" content="website" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&family=Work+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"
-      integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <title>Portfolio Albert!!!</title>
     <link rel="stylesheet" href="estilo.css" />
   </head>
   <body>
-    <!-- MENU ENCABEZADO -->
-    <div class="contenedor-header">
-      <header>
-        <div class="logo">
-          <a href="#">Alberto García</a>
-        </div>
-        <nav id="nav">
+    <div class="progreso-scroll" aria-hidden="true"></div>
+
+    <!-- ============ CABECERA ============ -->
+    <header class="cabecera" id="cabecera">
+      <div class="cabecera-inner">
+        <a href="#inicio" class="logo" aria-label="Ir al inicio">
+          <span class="logo-marca">AG</span>
+          <span class="logo-texto">Alberto García</span>
+        </a>
+
+        <nav id="nav" class="nav" aria-label="Navegación principal">
           <ul>
-            <li><a href="#inicio" onclick="seleccionar()">INICIO</a></li>
-            <li><a href="#sobremi" onclick="seleccionar()">SOBRE MI</a></li>
-            <li><a href="#skills" onclick="seleccionar()">SKILLS</a></li>
-            <li>
-              <a href="#curriculum" onclick="seleccionar()">CURRICULUM</a>
-            </li>
-            <li><a href="#portfolio" onclick="seleccionar()">PORTFOLIO</a></li>
-            <li><a href="#contacto" onclick="seleccionar()">CONTACTO</a></li>
+            <li><a href="#inicio" class="activo">Inicio</a></li>
+            <li><a href="#sobremi">Sobre mí</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#curriculum">Trayectoria</a></li>
+            <li><a href="#portfolio">Proyectos</a></li>
+            <li><a href="#contacto" class="nav-cta">Contacto</a></li>
           </ul>
         </nav>
-        <div class="nav-responsive" onclick="mostrarOcultarMenu()">
-          <i class="fa-solid fa-bars"></i>
-        </div>
-      </header>
-    </div>
 
-    <!-- SECCION INICIO -->
-    <section id="inicio" class="inicio">
-      <div class="contenido-banner">
-        <div class="contenedor-img">
-          <img src="img/yo.JPG" alt="" />
-        </div>
-        <h1>ALBERTO GARCIA</h1>
-        <h2>Desarrollador FullStack</h2>
-        <div class="redes">
-          <a href="https://www.facebook.com/profile.php?id=100046321253239"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/elranxo/"><i class="fa-brands fa-instagram"></i></a>
-          <a href="https://www.linkedin.com/in/alberto-miguel-garcia-simo/"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://stackoverflow.com/questions"><i class="fa-brands fa-stack-overflow"></i></a>
-          <a href="https://github.com/algarciasi"><i class="fa-brands fa-github"></i></a>
-        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
       </div>
-    </section>
+    </header>
 
-    <!-- SECCION SOBRE MI -->
-    <section id="sobremi" class="sobremi">
-      <div class="contenido-seccion">
-        <h2>Sobre Mí</h2>
-        <p>
-          <span>Hola, soy Alberto García</span> tengo 39 años, soy un apasionado
-          de la informática y de la tecnología en general. Tengo experiencia en
-          el desarrollo de aplicaciones web tanto en la parte de Frontend como
-          el Backend, utilizando tecnologias modernas como JS, TS y Frameworks
-          como Angular para el Frontend y Java con SpringBoot para el
-          Backend. Me considero una persona muy metódica, organizada y orientada
-          a la calidad. Me gusta trabajar en equipo y me considero muy exigente.
-        </p>
+    <main>
+      <!-- ============ INICIO ============ -->
+      <section id="inicio" class="inicio">
+        <div class="inicio-fondo" aria-hidden="true">
+          <div class="rejilla"></div>
+          <div class="halo halo-1"></div>
+          <div class="halo halo-2"></div>
+        </div>
 
-        <div class="fila">
-          <!-- datos personales -->
-          <div class="col">
-            <h3>Datos Personales</h3>
-            <ul>
-              <li>
-                <strong>Cumpleaños</strong>
-                15-09-1986
-              </li>
-              <li>
-                <strong>Teléfono</strong>
-                678951544
-              </li>
-              <li>
-                <strong>Email</strong>
-                garcia.simo86@gmail.com
-              </li>
-              <li>
-                <strong>LinkedIn</strong>
-                www.linkedin.com/in/alberto-miguel-garcia-simo
-              </li>
-              <li>
-                <strong>Dirección</strong>
-                Carrer Sant Marcos 8 - Almenara Castellón - 12590
-              </li>
-              <li>
-                <strong>Cargo</strong>
-                <span>TECNICO DE OBSERVABILIDAD</span>
-              </li>
-            </ul>
+        <div class="contenedor inicio-grid">
+          <div class="inicio-texto">
+            <span class="estado"><span class="punto"></span> Disponible para nuevos retos</span>
+            <h1>
+              Hola, soy <span class="acento">Alberto García</span>
+            </h1>
+            <p class="rol">
+              <span class="prompt">&gt;</span>
+              <span id="rolTexto">SRE · DevOps &amp; Observability</span><span class="cursor" aria-hidden="true">|</span>
+            </p>
+            <p class="lead">
+              Hago que los sistemas se vean por dentro. Centralizo logs, métricas y trazas con
+              <strong>Elastic</strong>, <strong>OpenTelemetry</strong> y <strong>Grafana</strong> sobre
+              <strong>Kubernetes</strong>, gestiono cambios en infraestructura crítica y construyo aplicaciones web de punta a punta con
+              <strong>Angular</strong>, <strong>React</strong> y <strong>Spring Boot</strong>.
+            </p>
+
+            <div class="botones">
+              <a href="#portfolio" class="btn btn-primario">Ver proyectos <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="cv/CV Alberto García.pdf" download="CV_Alberto_Garcia.pdf" class="btn btn-secundario">
+                Descargar CV <i class="fa-solid fa-download"></i>
+              </a>
+            </div>
+
+            <div class="redes">
+              <a href="https://www.linkedin.com/in/alberto-miguel-garcia-simo/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://github.com/algarciasi" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="mailto:garcia.simo86@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
           </div>
 
-          <!-- intereses -->
-          <div class="col">
-            <h3>Intereses</h3>
-            <div class="contenedor-intereses">
-              <div class="interes">
-                <i class="fa-solid fa-mobile"></i>
-                <span>MOVILES</span>
-              </div>
-              <div class="interes">
-                <i class="fa-solid fa-headphones"></i>
-                <span>MUSICA</span>
-              </div>
-              <div class="interes">
-                <i class="fa-solid fa-plane"></i>
-                <span>VIAJAR</span>
-              </div>
-              <div class="interes">
-                <i class="fa-brands fa-apple"></i>
-                <span>MOBILE FAN</span>
-              </div>
-              <div class="interes">
-                <i class="fa-duotone fa-solid fa-dumbbell"></i>
-                <span>DEPORTE</span>
-              </div>
-              <div class="interes">
-                <i class="fa-solid fa-book"></i>
-                <span>LIBROS</span>
-              </div>
-              <div class="interes">
-                <i class="fa-solid fa-motorcycle"></i>
-                <span>MOTOS</span>
-              </div>
-              <div class="interes">
-                <i class="fa-solid fa-camera"></i>
-                <span>FOTOGRAFIA</span>
-              </div>
+          <div class="inicio-foto">
+            <div class="foto-marco">
+              <img src="img/yo.JPG" alt="Retrato de Alberto García" width="420" height="420" onerror="this.parentElement.classList.add('sin-foto')" />
+              <span class="foto-iniciales" aria-hidden="true">AG</span>
             </div>
+            <div class="chip-flotante chip-1"><i class="fa-solid fa-chart-line"></i> Observabilidad</div>
+            <div class="chip-flotante chip-2"><i class="fa-solid fa-dharmachakra"></i> Kubernetes</div>
+            <div class="chip-flotante chip-3"><i class="fa-solid fa-code"></i> FullStack</div>
           </div>
         </div>
-        <a href="cv/CV Alberto García.pdf" download="CV_Alberto_Garcia.pdf">
-          <button>
-            Descargar CV <i class="fa-solid fa-download"></i>
-            <span class="overlay"></span>
-          </button>
-        </a>
-        
-      </div>
-    </section>
 
-    <!-- SECCION SKILLS -->
-    <section class="skills" id="skills">
-      <div class="contenido-seccion">
-        <h2>Skills</h2>
-        <div class="fila">
-          <!-- Technical Skill -->
-          <div class="col">
-            <h3>Technical Skills</h3>
-            <div class="skill">
-              <span>Backend</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>75%</span>
-                </div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Frontend</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>80%</span>
-                </div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Diseño</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>90%</span>
-                </div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Lenguajes de Programación</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>80%</span>
-                </div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Herramientas e IDEs</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>70%</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- Professional Skills -->
-          <div class="col">
-            <h3>Professional Skills</h3>
-            <div class="skill">
-              <span>Trabajo en equipo</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>85%</span>
-                </div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Iniciativa</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>80%</span>
-                </div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Dedicación</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>100%</span>
-                </div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Toma de decisiones</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>85%</span>
-                </div>
-              </div>
-            </div>
-            <div class="skill">
-              <span>Solución de problemas</span>
-              <div class="barra-skill">
-                <div class="progreso">
-                  <span>85%</span>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="contenedor">
+          <ul class="cifras">
+            <li><strong data-contador="9" data-sufijo="+">9+</strong><span>años de experiencia IT</span></li>
+            <li><strong data-contador="2">2</strong><span>titulaciones en informática</span></li>
+            <li><strong>24×7</strong><span>sistemas críticos</span></li>
+            <li><strong data-contador="20" data-sufijo="+">20+</strong><span>tecnologías</span></li>
+          </ul>
         </div>
-      </div>
-    </section>
 
-    <!-- SECCION CURRICULUM -->
-    <section id="curriculum" class="curriculum">
-      <div class="contenido-seccion">
-        <h2>Curriculum</h2>
-        <div class="fila">
-          <div class="col izquierda">
-            <h3>Formación</h3>
-            <div class="item izq">
-              <h4>CFGS - DESARROLLO APLICACIONES WEB FULLSTACK</h4>
-              <span class="casa">UNIR FP</span>
-              <span class="fecha">2023 - 2025</span>
-              <p>
-                Capacidades adquiridas: Java, HTML, CSS, JS, TS, Angular,
-                SpringBoot, NodeJS, Figma, Git, Github, MySql, MongoDB,
-                ShellScript
-              </p>
-              <div class="conectori">
-                <div class="circuloi"></div>
-              </div>
-            </div>
-            <div class="item izq">
-              <h4>GRADO EN INFORMATICA DE GESTION</h4>
-              <span class="casa">Universidad Politécnica de Valencia</span>
-              <span class="fecha">2015</span>
-              <p>
-                Capacidades adquiridas: Java, Python, Haskell, C#, .NET, Hardware,
-                Sistemas Operativos
-              </p>
-              <div class="conectori">
-                <div class="circuloi"></div>
-              </div>
-            </div>
-            <div class="item izq">
-              <h4>Cursos y certificaciones</h4>
-              <span class="casa">Google, Udemy</span>
-              <span class="fecha">2023 - 2024</span>
-              <p>Google: Introduccion HTML y CSS</p>
-              <p>
-                Udemy: Frontend Web (HTML, CSS, JS), Master ELK,
-                Introduccion a Python, Javascript con NodeJS, Angular y Spring
-                Boot, Consultas y Creación de BBDD, Git, Github, ShellScript
-              </p>
-              <div class="conectori">
-                <div class="circuloi"></div>
-              </div>
-            </div>
-          </div>
+        <a href="#sobremi" class="scroll-abajo" aria-label="Bajar a Sobre mí"><span></span></a>
+      </section>
 
-          <div class="col derecha">
-            <h3>Experiencia laboral</h3>
-            <div class="item der">
-              <h4>TÉCNICO DE OBSERVABILIDAD</h4>
-              <span class="casa">Mercadona S.A.</span>
-              <span class="fecha">Nov 2024 - </span>
-              <p>Logging centralizado con el Stack de Elastic, OpenTelemetry, Prometheus, Grafana, Ansible, AWX, Uso de herramientas de ticketing (Jira), Control de Versiones (GitLab), OCP, Docker, Kubernetes
-              </p>
-              <div class="conectord">
-                <div class="circulod"></div>
-              </div>
-            </div>
-            <div class="item der">
-              <h4>TÉCNICO DE OPERACIONES</h4>
-              <span class="casa">Mercadona S.A.</span>
-              <span class="fecha">Ene 2021 - Oct 2024</span>
-              <p>
-                Supervisión 24x7 de los sistemas informáticos (infraestructura,
-                aplicaciones). Monitorización con herramientas (OMI, Dynatrace,
-                Kibana, Grafana, Cloud Control, SCOM). Gestión de incidencias
-                (restablecer el servicio) con Cliente Interno. Ejecución de
-                Intervenciones en PRO/PRE/ITG/DEV en Entornos GCP, OCP y en
-                Entornos SAP. Uso de herramientas de ticketing (Jira). Atención
-                a cliente interno (Oficinas, TIendas y Almacenes).
-              </p>
-              <div class="conectord">
-                <div class="circulod"></div>
-              </div>
-            </div>
-            <div class="item der">
-              <h4>BANDEJERO PATERNA</h4>
-              <span class="casa">Mercadona S.A.</span>
-              <span class="fecha">Nov 2018 - Ene 2021</span>
-              <p>
-                Preparación, Recepción y Expedición de pedidos en el almacen
-                909.
-              </p>
-              <div class="conectord">
-                <div class="circulod"></div>
-              </div>
-            </div>
-            <div class="item der">
-              <h4>TÉCNICO INFORMÁTICO</h4>
-              <span class="casa">Pescados de Playa S.L.</span>
-              <span class="fecha">Sept 2015 - Nov 2018</span>
-              <p>
-                Técnico de soporte a planta de producción. Implantación de
-                pistolas automáticas (como soporte con proveedor) para
-                expedición de productos y volcado automático en software de
-                gestión. Diseño web de la empresa con HTML y WORDPRESS. Diseño
-                de etiquetas de producto final.
-              </p>
-              <div class="conectord">
-                <div class="circulod"></div>
-              </div>
-            </div>
-            <div class="item der">
-              <h4>TÉCNICO INFORMÁTICO EN PRÁCTICAS</h4>
-              <span class="casa">Ajuntament Alberic</span>
-              <span class="fecha">Mar 2015 - Oct 2015</span>
-              <p>
-                Técnico de soporte HelpDesk para usuarios en Sistemas WIndows y
-                Linux. Soporte de VIrtualización, Redes y Hosting de la web del
-                Ajuntament. Soporte de Redes y Hardware de la biblioteca
-                municipal.
-              </p>
-              <div class="conectord">
-                <div class="circulod"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+      <!-- ============ SOBRE MÍ ============ -->
+      <section id="sobremi" class="seccion sobremi">
+        <div class="contenedor">
+          <header class="titulo-seccion revelar">
+            <span class="etiqueta">01 · Sobre mí</span>
+            <h2>Del soporte 24×7 a la <span class="acento">observabilidad</span></h2>
+          </header>
 
-    <!-- SECCION PORTFOLIO -->
-    <section id="portfolio" class="portfolio">
-      <div class="contenido-seccion">
-        <h2>PORTFOLIO</h2>
-        <div class="galeria">
-          <div class="proyecto">
-            <a href="https://listaproductosapi.netlify.app/" target="_blank">
-              <img src="img/p1.jpg" alt="" />
-              <div class="overlay">
-                <h3>Diseño Angular</h3>
-                <p>Lista Productos</p>
-              </div>
-            </a>
-          </div>
+          <div class="sobremi-grid">
+            <div class="sobremi-texto revelar">
+              <p>
+                Soy un apasionado de la informática con una trayectoria poco habitual: empecé dando soporte
+                técnico y pasé años <strong>supervisando sistemas críticos 24×7</strong>. De ahí di el salto a la
+                <strong>observabilidad</strong>, donde me formé y me especialicé en logging centralizado, métricas
+                y monitorización de plataformas a gran escala.
+              </p>
+              <p>
+                Después di el salto a una consultoría, <strong>Metrica Consulting</strong>, donde trabajo como
+                <strong>SRE, DevOps &amp; Observability</strong>. Me he especializado en la <strong>gestión de cambios</strong>
+                y en la monitorización de aplicaciones e infraestructura con <strong>Grafana y Elastic</strong>,
+                ampliando mis conocimientos en frameworks e infraestructura.
+              </p>
+              <p>
+                En paralelo me he formado como <strong>desarrollador FullStack</strong> (JS, TS, Angular, React, Java y
+                Spring Boot), así que entiendo los sistemas desde los dos lados: cómo se construyen y cómo
+                se comportan en producción.
+              </p>
+              <p>
+                Me defino como una persona metódica, organizada y orientada a la calidad. Disfruto trabajando
+                en equipo y soy exigente conmigo mismo.
+              </p>
 
-          <div class="proyecto">
-            <a href="https://algarciasi.github.io/Tarea-3---Agencia-Viajes/viajes.html" target="_blank">
-              <img src="img/p2.jpg" alt="" />
-              <div class="overlay">
-                <h3>Diseño Web</h3>
-                <p>Agencia Viajes</p>
-              </div>
-            </a>
-          </div>
-          
-          <div class="proyecto">
-            <img src="img/p3.jpg" alt="" />
-            <div class="overlay">
-              <h3>Diseño SpringBoot</h3>
-              <p>Cajero Virtual</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCION CONTACTO -->
-    <section id="contacto" class="contacto">
-      <div class="contenido-seccion">
-        <h2>CONTACTO</h2>
-        <div class="fila">
-          <!-- Formulario -->
-          <div class="col">
-            <input type="text" placeholder="Tú Nombre" />
-            <input type="text" placeholder="Número teléfono" />
-            <input type="text" placeholder="Dirección de correo" />
-            <input type="text" placeholder="Asunto" />
-            <textarea
-              name=""
-              id=""
-              cols="30"
-              rows="10"
-              placeholder="Escribe aquí tu mensaje"
-            ></textarea>
-            <button>
-              Enviar Mensaje<i class="fa-solid fa-paper-plane"></i>
-              <span class="overlay"></span>
-            </button>
-          </div>
-          <!-- Mapa -->
-          <div class="col">
-            <img src="img/ubicacion.png" alt="" />
-            <div class="info">
-              <ul>
-                <li>
-                  <i class="fa-solid fa-location-dot"></i>
-                  Carrer Sant Marcos 8 - Almenara Castellón - 12590
-                </li>
-                <li>
-                  <i class="fa-solid fa-mobile-screen"></i>
-                  Llámame: 678951544
-                </li>
-                <li>
-                  <i class="fa-solid fa-envelope"></i>
-                  Email: garcia.simo86@gmail.com
-                </li>
+              <ul class="datos">
+                <li><i class="fa-solid fa-briefcase"></i><div><span>Cargo actual</span>SRE · DevOps &amp; Observability</div></li>
+                <li><i class="fa-solid fa-location-dot"></i><div><span>Ubicación</span>El Herrumblar, Cuenca</div></li>
+                <li><i class="fa-solid fa-envelope"></i><div><span>Email</span><a href="mailto:garcia.simo86@gmail.com">garcia.simo86@gmail.com</a></div></li>
+                <li><i class="fa-brands fa-linkedin-in"></i><div><span>LinkedIn</span><a href="https://www.linkedin.com/in/alberto-miguel-garcia-simo/" target="_blank" rel="noopener">alberto-miguel-garcia-simo</a></div></li>
               </ul>
             </div>
+
+            <aside class="sobremi-lateral revelar">
+              <div class="tarjeta terminal">
+                <div class="terminal-barra"><span></span><span></span><span></span><em>alberto@obs ~ </em></div>
+<pre><code><span class="c-gris"># perfil.yaml</span>
+<span class="c-acento">nombre</span>: Alberto García
+<span class="c-acento">rol</span>: SRE · DevOps · Observability
+<span class="c-acento">stack</span>:
+  - elastic / opentelemetry
+  - prometheus / grafana
+  - kubernetes / openshift
+  - angular / react / spring boot
+<span class="c-acento">estado</span>: <span class="c-verde">running</span> ✔</code></pre>
+              </div>
+
+              <h3>Fuera del teclado</h3>
+              <div class="intereses">
+                <span><i class="fa-solid fa-headphones"></i> Música</span>
+                <span><i class="fa-solid fa-plane"></i> Viajar</span>
+                <span><i class="fa-solid fa-mobile-screen"></i> Tecnología móvil</span>
+                <span><i class="fa-solid fa-dumbbell"></i> Deporte</span>
+                <span><i class="fa-solid fa-book"></i> Libros</span>
+                <span><i class="fa-solid fa-motorcycle"></i> Motos</span>
+                <span><i class="fa-solid fa-camera"></i> Fotografía</span>
+              </div>
+            </aside>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- footer -->
-    <footer>
-      <a href="#inicio" class="arriba">
-        <i class="fa-solid fa-angles-up"></i>
-      </a>
-      <div class="redes">
-        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#"><i class="fa-brands fa-stack-overflow"></i></a>
-          <a href="#"><i class="fa-brands fa-github"></i></a>
+      <!-- ============ SKILLS ============ -->
+      <section id="skills" class="seccion skills">
+        <div class="contenedor">
+          <header class="titulo-seccion revelar">
+            <span class="etiqueta">02 · Skills</span>
+            <h2>Mi <span class="acento">stack</span> tecnológico</h2>
+            <p>Herramientas que uso a diario en producción y en mis proyectos.</p>
+          </header>
+
+          <div class="skills-grid">
+            <article class="skill-card destacada revelar">
+              <div class="skill-icono"><i class="fa-solid fa-chart-line"></i></div>
+              <h3>Observabilidad</h3>
+              <p>Logs, métricas y trazas centralizados para ver qué pasa antes de que duela.</p>
+              <ul class="tags">
+                <li>Elastic Stack</li><li>OpenTelemetry</li><li>Prometheus</li><li>Grafana</li><li>Kibana</li><li>Dynatrace</li>
+              </ul>
+            </article>
+
+            <article class="skill-card revelar">
+              <div class="skill-icono"><i class="fa-solid fa-cubes"></i></div>
+              <h3>DevOps &amp; Cloud</h3>
+              <p>Contenedores, orquestación y automatización de despliegues e intervenciones.</p>
+              <ul class="tags">
+                <li>Kubernetes</li><li>OpenShift</li><li>Docker</li><li>Ansible</li><li>AWX</li><li>GCP</li><li>GitLab</li><li>Gestión de cambios</li>
+              </ul>
+            </article>
+
+            <article class="skill-card revelar">
+              <div class="skill-icono"><i class="fa-solid fa-server"></i></div>
+              <h3>Backend</h3>
+              <p>APIs REST y lógica de negocio robusta y mantenible.</p>
+              <ul class="tags">
+                <li>Java</li><li>Spring Boot</li><li>Node.js</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Python</li>
+              </ul>
+            </article>
+
+            <article class="skill-card revelar">
+              <div class="skill-icono"><i class="fa-solid fa-display"></i></div>
+              <h3>Frontend</h3>
+              <p>Interfaces limpias, responsive y cuidadas en el detalle.</p>
+              <ul class="tags">
+                <li>Angular</li><li>React</li><li>TypeScript</li><li>JavaScript</li><li>HTML / CSS</li><li>Android</li><li>Figma</li>
+              </ul>
+            </article>
+
+            <article class="skill-card revelar">
+              <div class="skill-icono"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+              <h3>Herramientas</h3>
+              <p>El día a día de un equipo de ingeniería.</p>
+              <ul class="tags">
+                <li>Git</li><li>GitHub</li><li>Jira</li><li>Shell Script</li><li>Linux</li><li>Artifactory</li><li>Kubernetes</li>
+              </ul>
+            </article>
+          </div>
+
+          <h3 class="subtitulo revelar">Cómo trabajo</h3>
+          <div class="soft-grid">
+            <div class="soft revelar"><i class="fa-solid fa-people-group"></i><h4>Trabajo en equipo</h4><p>Coordinación diaria con equipos de desarrollo, sistemas y negocio.</p></div>
+            <div class="soft revelar"><i class="fa-solid fa-bolt"></i><h4>Resolución bajo presión</h4><p>Años restableciendo servicio en incidencias de producción 24×7.</p></div>
+            <div class="soft revelar"><i class="fa-solid fa-list-check"></i><h4>Método y calidad</h4><p>Organizado, metódico y exigente con el resultado final.</p></div>
+            <div class="soft revelar"><i class="fa-solid fa-rocket"></i><h4>Iniciativa</h4><p>Formación continua, interpretación de datos y mejora constante de los paneles de monitorización.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TRAYECTORIA ============ -->
+      <section id="curriculum" class="seccion curriculum">
+        <div class="contenedor">
+          <header class="titulo-seccion revelar">
+            <span class="etiqueta">03 · Trayectoria</span>
+            <h2>Experiencia y <span class="acento">formación</span></h2>
+          </header>
+
+          <div class="pestanas revelar" role="tablist">
+            <button role="tab" class="pestana activa" aria-selected="true" data-panel="panel-exp"><i class="fa-solid fa-briefcase"></i> Experiencia</button>
+            <button role="tab" class="pestana" aria-selected="false" data-panel="panel-form"><i class="fa-solid fa-graduation-cap"></i> Formación</button>
+          </div>
+
+          <!-- Experiencia -->
+          <div class="panel activo" id="panel-exp" role="tabpanel">
+            <ol class="timeline">
+              <li class="hito actual revelar">
+                <div class="hito-meta"><span class="fecha">Jun 2026 — Actualidad</span><span class="empresa">Metrica Consulting</span></div>
+                <div class="hito-cuerpo">
+                  <h3>SRE, DevOps &amp; Observability <span class="badge">Actual</span></h3>
+                  <p>Creación de paneles de Grafana y mejora de procesos. Gestión de cambios, control de la infraestructura y basculado de tráfico. Orquestación de la respuesta en incidencias.</p>
+                  <ul class="tags"><li>Grafana</li><li>Elastic</li><li>Kubernetes</li><li>Artifactory</li><li>Gestión de cambios</li><li>Gestión de incidencias</li></ul>
+                </div>
+              </li>
+              <li class="hito revelar">
+                <div class="hito-meta"><span class="fecha">Nov 2024 — Jun 2026</span><span class="empresa">Mercadona S.A.</span></div>
+                <div class="hito-cuerpo">
+                  <h3>Técnico de Observabilidad</h3>
+                  <p>Logging centralizado con el Stack de Elastic y OpenTelemetry. Métricas y dashboards con Prometheus y Grafana. Automatización con Ansible y AWX sobre OpenShift, Docker y Kubernetes.</p>
+                  <ul class="tags"><li>Elastic</li><li>OpenTelemetry</li><li>Prometheus</li><li>Grafana</li><li>Ansible / AWX</li><li>OCP</li><li>GitLab</li><li>Jira</li></ul>
+                </div>
+              </li>
+              <li class="hito revelar">
+                <div class="hito-meta"><span class="fecha">Ene 2021 — Oct 2024</span><span class="empresa">Mercadona S.A.</span></div>
+                <div class="hito-cuerpo">
+                  <h3>Técnico de Operaciones</h3>
+                  <p>Supervisión 24×7 de infraestructura y aplicaciones. Gestión de incidencias para restablecer el servicio e intervenciones en PRO, PRE, ITG y DEV sobre GCP, OpenShift y SAP. Soporte a oficinas, tiendas y almacenes.</p>
+                  <ul class="tags"><li>Dynatrace</li><li>Kibana</li><li>Grafana</li><li>OMI</li><li>SCOM</li><li>Cloud Control</li><li>GCP</li></ul>
+                </div>
+              </li>
+              <li class="hito revelar">
+                <div class="hito-meta"><span class="fecha">Nov 2018 — Ene 2021</span><span class="empresa">Mercadona S.A.</span></div>
+                <div class="hito-cuerpo">
+                  <h3>Operario de logística · Paterna</h3>
+                  <p>Preparación, recepción y expedición de pedidos en bloque logístico. Conocimiento de la operativa real que hoy monitorizo desde sistemas.</p>
+                </div>
+              </li>
+              <li class="hito revelar">
+                <div class="hito-meta"><span class="fecha">Sept 2015 — Nov 2018</span><span class="empresa">Pescados de Playa S.L.</span></div>
+                <div class="hito-cuerpo">
+                  <h3>Técnico Informático</h3>
+                  <p>Soporte a planta de producción. Implantación, junto al proveedor, de lectores automáticos para la expedición y volcado en el software de gestión. Web corporativa (HTML y WordPress) y diseño de etiquetas de producto.</p>
+                </div>
+              </li>
+              <li class="hito revelar">
+                <div class="hito-meta"><span class="fecha">Mar 2015 — Oct 2015</span><span class="empresa">Ajuntament d'Alberic</span></div>
+                <div class="hito-cuerpo">
+                  <h3>Técnico Informático (prácticas)</h3>
+                  <p>HelpDesk en Windows y Linux. Soporte de virtualización, redes y hosting de la web municipal, y de redes y hardware de la biblioteca.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <!-- Formación -->
+          <div class="panel" id="panel-form" role="tabpanel" hidden>
+            <div class="formacion-grid">
+              <div class="bloque-titulos">
+                <h3 class="bloque-titulo"><i class="fa-solid fa-graduation-cap"></i> Titulación oficial</h3>
+                <article class="titulo-card revelar">
+                  <span class="titulo-fecha">2023 — 2025</span>
+                  <h4>CFGS Desarrollo de Aplicaciones Web</h4>
+                  <span class="titulo-centro">UNIR FP</span>
+                  <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Angular</li><li>TypeScript</li><li>Node.js</li><li>MySQL</li><li>MongoDB</li><li>Git</li></ul>
+                </article>
+                <article class="titulo-card revelar">
+                  <span class="titulo-fecha">2015 · <em>Pendiente</em></span>
+                  <h4>Grado en Informática de Gestión</h4>
+                  <span class="titulo-centro">Universitat Politècnica de València</span>
+                  <ul class="tags"><li>Java</li><li>Python</li><li>Haskell</li><li>C# / .NET</li><li>Sistemas Operativos</li></ul>
+                </article>
+                <div class="otros-cursos revelar">
+                  <h4>Otros cursos</h4>
+                  <p>Angular y Spring Boot · JavaScript con Node.js · Frontend Web · Python · Bases de datos · Git y GitHub · Shell Script · Google: Introducción a HTML y CSS</p>
+                </div>
+              </div>
+
+              <div class="bloque-certs">
+                <h3 class="bloque-titulo"><i class="fa-solid fa-award"></i> Certificaciones</h3>
+                <div class="certs-grid revelar">
+                  <article class="cert en-curso">
+                    <div class="cert-top"><i class="fa-brands fa-aws"></i><span class="cert-estado">En curso</span></div>
+                    <h4>AWS Certified Cloud Practitioner</h4>
+                    
+                    <span class="cert-emisor">Amazon Web Services</span>
+                  </article>
+                  <article class="cert en-curso">
+                    <div class="cert-top"><i class="fa-brands fa-microsoft"></i><span class="cert-estado">En curso</span></div>
+                    <h4>Azure Fundamentals (AZ-900)</h4>
+                    
+                    <span class="cert-emisor">Microsoft</span>
+                  </article>
+                  <article class="cert en-curso">
+                    <div class="cert-top"><i class="fa-solid fa-infinity"></i><span class="cert-estado">En curso</span></div>
+                    <h4>DevOps Integral</h4>
+                    <p>Docker, Kubernetes, Jenkins, GitFlow CI/CD y Linux LPI</p>
+                    <span class="cert-emisor">Udemy</span>
+                  </article>
+                  <article class="cert en-curso">
+                    <div class="cert-top"><i class="fa-brands fa-linux"></i><span class="cert-estado">En curso</span></div>
+                    <h4>Linux LPI</h4>
+                    
+                    <span class="cert-emisor">Udemy</span>
+                  </article>
+                  <article class="cert">
+                    <div class="cert-top"><i class="fa-solid fa-language"></i><span class="cert-estado">Dic 2025</span></div>
+                    <h4>B1 APTIS Inglés</h4>
+                    
+                    <span class="cert-emisor">British Council</span>
+                  </article>
+                  <article class="cert">
+                    <div class="cert-top"><i class="fa-solid fa-satellite-dish"></i><span class="cert-estado">2024</span></div>
+                    <h4>OpenTelemetry: Instrumentation for applications</h4>
+                    <p>LFS148</p>
+                    <span class="cert-emisor">Udemy</span>
+                  </article>
+                  <article class="cert">
+                    <div class="cert-top"><i class="fa-solid fa-magnifying-glass-chart"></i><span class="cert-estado">2024</span></div>
+                    <h4>Mastering ElasticStack (ELK)</h4>
+                    <p>e Introducción a la Observabilidad</p>
+                    <span class="cert-emisor">Udemy</span>
+                  </article>
+                  <article class="cert">
+                    <div class="cert-top"><i class="fa-brands fa-docker"></i><span class="cert-estado">2024</span></div>
+                    <h4>Especialización en Docker y Kubernetes</h4>
+                    
+                    <span class="cert-emisor">Udemy</span>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROYECTOS ============ -->
+      <section id="portfolio" class="seccion portfolio">
+        <div class="contenedor">
+          <header class="titulo-seccion revelar">
+            <span class="etiqueta">04 · Proyectos</span>
+            <h2>Cosas que he <span class="acento">construido</span></h2>
+          </header>
+
+          <!-- PENDIENTE: URLs y capturas reales de Lógica Fit, Lógica Fit Android y OrtoZen (href="#") -->
+          <div class="proyectos">
+            <article class="proyecto revelar">
+              <div class="proyecto-img">
+                <img src="img/logica-fit.jpg" alt="Captura de la web de Lógica Fit" loading="lazy" onerror="this.parentElement.classList.add('sin-img')" />
+                <i class="fa-solid fa-dumbbell placeholder-icono" aria-hidden="true"></i>
+              </div>
+              <div class="proyecto-cuerpo">
+                <span class="proyecto-cat">Arquitectura FullStack</span>
+                <h3>Lógica Fit</h3>
+                <p>Aplicación web de entrenamiento personal, running y nutrición. Un proyecto nacido de mi pasión por el fitness y la programación.</p>
+                <ul class="tags"><li>React</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+                <div class="proyecto-links">
+                  <a href="#" target="_blank" rel="noopener">Visitar proyecto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </article>
+            <article class="proyecto revelar">
+              <div class="proyecto-img">
+                <img src="img/logica-fit-android.jpg" alt="Pantalla de inicio de sesión de la app Lógica Fit para Android" loading="lazy" onerror="this.parentElement.classList.add('sin-img')" />
+                <i class="fa-brands fa-android placeholder-icono" aria-hidden="true"></i>
+              </div>
+              <div class="proyecto-cuerpo">
+                <span class="proyecto-cat">Arquitectura Android</span>
+                <h3>Lógica Fit Android</h3>
+                <p>Aplicación móvil nativa para Android del ecosistema Lógica Fit, diseñada para llevar el seguimiento deportivo a cualquier lugar.</p>
+                <ul class="tags"><li>Android Studio</li><li>Mobile</li></ul>
+                <div class="proyecto-links">
+                  <a href="#" target="_blank" rel="noopener">Visitar proyecto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </article>
+            <article class="proyecto revelar">
+              <div class="proyecto-img">
+                <img src="img/ortozen.jpg" alt="Captura de la tienda online OrtoZen" loading="lazy" onerror="this.parentElement.classList.add('sin-img')" />
+                <i class="fa-solid fa-shoe-prints placeholder-icono" aria-hidden="true"></i>
+              </div>
+              <div class="proyecto-cuerpo">
+                <span class="proyecto-cat">E-commerce</span>
+                <h3>OrtoZen</h3>
+                <p>Plataforma integral de venta de material ortopédico, con un completo sistema interno para la gestión de administración y contabilidad.</p>
+                <ul class="tags"><li>React</li><li>Vite</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+                <div class="proyecto-links">
+                  <a href="#" target="_blank" rel="noopener">Visitar proyecto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="mas-proyectos revelar">
+            <a href="https://github.com/algarciasi" target="_blank" rel="noopener" class="btn btn-secundario">Más en GitHub <i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACTO ============ -->
+      <section id="contacto" class="seccion contacto">
+        <div class="contenedor">
+          <div class="contacto-caja revelar">
+            <div class="contacto-info">
+              <span class="etiqueta">05 · Contacto</span>
+              <h2>¿Hablamos?</h2>
+              <p>Si buscas a alguien para observabilidad, DevOps o desarrollo web, escríbeme y te respondo lo antes posible.</p>
+              <ul>
+                <li><i class="fa-solid fa-envelope"></i><a href="mailto:garcia.simo86@gmail.com">garcia.simo86@gmail.com</a></li>
+                <li><i class="fa-brands fa-linkedin-in"></i><a href="https://www.linkedin.com/in/alberto-miguel-garcia-simo/" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><i class="fa-solid fa-location-dot"></i>El Herrumblar, Cuenca · España</li>
+              </ul>
+            </div>
+
+            <!-- El formulario abre el cliente de correo con el mensaje ya redactado (no necesita servidor). -->
+            <form class="formulario" id="formContacto" novalidate>
+              <div class="campo">
+                <input type="text" id="nombre" name="nombre" placeholder=" " required autocomplete="name" />
+                <label for="nombre">Tu nombre</label>
+              </div>
+              <div class="campo">
+                <input type="email" id="email" name="email" placeholder=" " required autocomplete="email" />
+                <label for="email">Tu email</label>
+              </div>
+              <div class="campo">
+                <input type="text" id="asunto" name="asunto" placeholder=" " required />
+                <label for="asunto">Asunto</label>
+              </div>
+              <div class="campo">
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder=" " required></textarea>
+                <label for="mensaje">Mensaje</label>
+              </div>
+              <button type="submit" class="btn btn-primario">Enviar mensaje <i class="fa-solid fa-paper-plane"></i></button>
+              <p class="form-estado" id="formEstado" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="pie">
+      <div class="contenedor pie-inner">
+        <a href="#inicio" class="logo"><span class="logo-marca">AG</span></a>
+        <p>© <span id="anio">2026</span> Alberto García · Hecho a mano con HTML, CSS y JS</p>
+        <div class="redes">
+          <a href="https://www.linkedin.com/in/alberto-miguel-garcia-simo/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/algarciasi" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:garcia.simo86@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
       </div>
+      <a href="#inicio" class="arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up"></i></a>
     </footer>
 
     <script src="script.js"></script>
